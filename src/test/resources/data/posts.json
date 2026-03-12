@@ -1,0 +1,5 @@
+[
+  { "title": "My First Post", "body": "This is first post", "userId": 1 },
+  { "title": "Automation Testing", "body": "Karate API test", "userId": 2 },
+  { "title": "JSONPlaceholder Demo", "body": "Data-driven feature", "userId": 3 }
+]
